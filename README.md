@@ -337,6 +337,8 @@
   [MiniPixel🗒️Tiny pixel art editor](https://github.com/fabioarnold/MiniPixel) 
   - ![Star](https://img.shields.io/github/stars/kooparse/mogwai?color=orange)
   [mogwai🗒️Graphic utility used to manipulate objects in 3D for scene editing (commonly called Gizmo)](https://github.com/kooparse/mogwai) 
+  - ![Star](https://img.shields.io/github/stars/OpalPlayer/OpalPlayer?color=orange)
+  [Opal🗒️Native media player and streaming hub (movies, TV, anime, live TV, torrents, manga) built on dvui and libmpv](https://github.com/OpalPlayer/OpalPlayer)
   - ![Star](https://img.shields.io/github/stars/dantecatalfamo/OpenCSE?color=orange)
   [OpenCSE🗒️Free implementation of the Can't Stop Express dice game](https://github.com/dantecatalfamo/OpenCSE) 
   - ![Star](https://img.shields.io/github/stars/floooh/pacman.zig?color=orange)
