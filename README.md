@@ -507,6 +507,8 @@
   [proxy-wasm-cloud-logging-trace-context🗒️A proxy-wasm compliant WebAssembly module for making proxies integrate with Google Cloud Logging](https://github.com/kauche/proxy-wasm-cloud-logging-trace-context) 
   - ![Star](https://img.shields.io/github/stars/riverwm/river?color=orange)
   [river🗒️A dynamic tiling Wayland compositor](https://github.com/riverwm/river)
+  - ![Star](https://img.shields.io/github/stars/incidere/sieveguard?color=orange)
+  [sieveguard🗒️Zero-bloat pure-Zig Telegram anti-spam guard (distorted PNG captcha, CAS, Channel_Bot killer) and extortion-free public group search](https://github.com/incidere/sieveguard)
   - ![Star](https://img.shields.io/github/stars/dominikh/wayfarer?color=orange)
   [wayfarer🗒️Experiments involving a Zig Wayland compositor](https://github.com/dominikh/wayfarer) 
   - ![Star](https://img.shields.io/github/stars/ifreund/waylock?color=orange)
