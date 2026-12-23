@@ -1,0 +1,10 @@
+{
+  "ignorePatterns": [
+    {
+      "pattern": "^https://tangled\\.(sh|org)/"
+    },
+    {
+      "pattern": "^https://ziglings\\.org"
+    }
+  ]
+}
