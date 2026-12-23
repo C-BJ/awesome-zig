@@ -543,6 +543,8 @@
   [solana-program-sdk-zig🗒️Write Solana programs in Zig](https://github.com/joncinque/solana-program-sdk-zig)
   - ![Star](https://img.shields.io/github/stars/jsign/verkle-crypto?color=orange)
   [verkle-crypto🗒️Cryptography for Ethereum Verkle Trees](https://github.com/jsign/verkle-crypto) 
+  - ![Star](https://img.shields.io/github/stars/cryptuon/zig-evm?color=orange)
+  [zig-evm🗒️Research prototype of an embeddable EVM with an experimental Block-STM executor and a C ABI](https://github.com/cryptuon/zig-evm)
   - ![Star](https://img.shields.io/github/stars/OffchainLabs/zig-on-stylus?color=orange)
   [zig-on-stylus🗒️EVM-interoperable smart contracts written in Zig](https://github.com/OffchainLabs/zig-on-stylus)
 
