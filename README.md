@@ -969,6 +969,8 @@
 
   - ![Star](https://img.shields.io/github/stars/Luukdegram/apple_pie?color=orange)
   [apple_pie🗒️Basic HTTP server implementation in Zig](https://github.com/Luukdegram/apple_pie) 
+  - ![Star](https://img.shields.io/github/stars/Autotouch-AI/autotouch-zig?color=orange)
+  [autotouch-zig🗒️Official zero-dependency Zig 0.14+ SDK for the Autotouch AI REST API](https://github.com/Autotouch-AI/autotouch-zig)
   - ![Star](https://img.shields.io/github/stars/kubkon/espresso-zig?color=orange)
   [espresso-zig🗒️Zig bindings for espresso C library](https://github.com/kubkon/espresso-zig) 
   - ![Star](https://img.shields.io/github/stars/malcolmstill/foxwren?color=orange)
