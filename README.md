@@ -177,6 +177,8 @@
   [pbui-main🗒️The main repository for the PBUI project](https://github.com/pbui-project/pbui-main) 
   - ![Star](https://img.shields.io/github/stars/ekzhang/redis-rope?color=orange)
   [redis-rope🗒️A fast native data type for manipulating large strings in Redis](https://github.com/ekzhang/redis-rope) 
+  - ![Star](https://img.shields.io/github/stars/dev-dami/wolysh?color=orange)
+  [wolysh🗒️Unix shell for macOS and Linux with its own readable scripting language and Bash compatibility](https://github.com/dev-dami/wolysh)
   - ![Star](https://img.shields.io/github/stars/kubkon/zcoff?color=orange)
   [zcoff🗒️Like dumpbin.exe but cross-platform](https://github.com/kubkon/zcoff)
   - ![Star](https://img.shields.io/github/stars/mjgil-zig/zdu?color=orange)
