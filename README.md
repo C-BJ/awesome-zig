@@ -434,6 +434,8 @@
   [zestos🗒️A unix os written in zig for riscv64](https://github.com/csirak/zestos)  
   - ![Star](https://img.shields.io/github/stars/markfirmware/zig-bare-metal-raspberry-pi?color=orange)
   [zig-bare-metal-raspberry-pi🗒️Bare metal raspberry pi program written in zig](https://github.com/markfirmware/zig-bare-metal-raspberry-pi) 
+  - ![Star](https://img.shields.io/github/stars/nanofilm/zigkern?color=orange)
+  [ZigKern🗒️Experimental x86_64 hobby kernel in Zig with a VGA console and a round-robin scheduler](https://github.com/nanofilm/zigkern)
   - ![Star](https://img.shields.io/github/stars/leecannon/zig-x86_64?color=orange)
   [zig-x86_64🗒️Support for x86_64 specific instructions (e.g. TLB flush), registers (e.g. control registers), and structures (e.g. page tables)](https://github.com/leecannon/zig-x86_64)
   - ![Star](https://img.shields.io/github/stars/javiorfo/ztatusbar)
