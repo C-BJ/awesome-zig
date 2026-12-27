@@ -177,6 +177,8 @@
   [pbui-main🗒️The main repository for the PBUI project](https://github.com/pbui-project/pbui-main) 
   - ![Star](https://img.shields.io/github/stars/ekzhang/redis-rope?color=orange)
   [redis-rope🗒️A fast native data type for manipulating large strings in Redis](https://github.com/ekzhang/redis-rope) 
+  - ![Star](https://img.shields.io/github/stars/vmvarela/sql-pipe?color=orange)
+  [sql-pipe🗒️Query CSV, JSON, NDJSON, YAML, XML and Parquet data with SQL from the command line, using an embedded SQLite database and no server](https://github.com/vmvarela/sql-pipe)
   - ![Star](https://img.shields.io/github/stars/kubkon/zcoff?color=orange)
   [zcoff🗒️Like dumpbin.exe but cross-platform](https://github.com/kubkon/zcoff)
   - ![Star](https://img.shields.io/github/stars/mjgil-zig/zdu?color=orange)
